@@ -60,7 +60,7 @@ const projects: Project[] = [
     title: 'ERP Multi-Stock & Retail',
     description:
       'Solution de gestion de stock multi-magasins destinée aux grands commerçants, pharmacies et supermarchés. Ventes avec tickets de caisse, approvisionnements, statistiques avancées, gestion des dettes (entreprise/clients), épargne client et gestion du personnel.',
-    url: 'https://hgb.gestion-pro.shop/hgb/public/login.php',
+    url: 'https://atcho.e-stock.online/',
     tags: ['Desktop', 'ERP', 'Gestion de stock', 'Retail'],
     images: [sol1, sol2, sol3, sol4, sol5, sol6, sol7, sol8],
   },

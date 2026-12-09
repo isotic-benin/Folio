@@ -8,8 +8,9 @@ import {
   SiNginx,
   SiApache,
   SiNextdotjs,
+  SiAngular,
   SiNodedotjs,
-  SiPhp,
+  SiSpringboot,
   SiSwagger,
   SiHtml5,
   SiCss,
@@ -84,9 +85,10 @@ const categories: SkillCategory[] = [
   {
     title: 'Développement',
     skills: [
-      { name: 'PHP', icon: <SiPhp /> },
+      { name: 'Java', icon: <SiSpringboot /> },
       { name: 'Node.js', icon: <SiNodedotjs /> },
       { name: 'Next.js', icon: <SiNextdotjs /> },
+      { name: 'Angular', icon: <SiAngular /> },
       { name: 'Swagger', icon: <SiSwagger /> },
       { name: 'HTML5', icon: <SiHtml5 /> },
       { name: 'CSS3', icon: <SiCss /> },
